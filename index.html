@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Ammu ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #ffdde1, #ee9ca7);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Floating Hearts */
+.heart {
+  position: absolute;
+  color: red;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+h1 {
+  margin-top: 40px;
+  color: #b30059;
+}
+
+.photo-frame {
+  margin-top: 20px;
+}
+
+.photo-frame img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 5px solid white;
+  box-shadow: 0 0 20px pink;
+}
+
+.message {
+  margin: 30px;
+  font-size: 20px;
+  color: #333;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.yes {
+  background-color: #ff4d88;
+  color: white;
+}
+
+.no {
+  background-color: white;
+  color: #ff4d88;
+  position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Valentine's Day My Ammu ❤️</h1>
+
+<!-- Add Your Photo Here -->
+<div class="photo-frame">
+  <!-- Replace photo.jpg with your image file name -->
+  <img src="photo.jpg" alt="Our Photo">
+</div>
+
+<div class="message">
+You are my happiness, my peace, my everything 💕 <br><br>
+Thankyou for loving me the way you do 🥺 <br><br>
+I am so lucky to have you in my life 🧿 <br><br>
+<b>I LOVE YOU AMMU 💋🫂❤️</b>
+</div>
+
+<h2>Will you be mine forever? 😏</h2>
+
+<button class="yes" onclick="alert('Yayyy ❤️ Forever Together 🫂💖')">Yes 💘</button>
+<button class="no" onmouseover="moveButton()">No 🙈</button>
+
+<!-- Floating Hearts Script -->
+<script>
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 6000);
+}
+
+setInterval(createHeart, 500);
+
+function moveButton() {
+  const button = document.querySelector(".no");
+  button.style.top = Math.random() * window.innerHeight + "px";
+  button.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
